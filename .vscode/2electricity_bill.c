@@ -20,6 +20,7 @@ int main()
     {
         bill=50*0.50+100*0.75+100*1.20+((unit-250)*1.50);
     }
-    float
+    float gst=bill*0.20;
+    printf("%.2f",bill+gst);
     
 }
